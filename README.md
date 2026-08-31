@@ -9,4 +9,9 @@ The project was started on the 22nd of July when the creator with the username j
 predecessor, **CRy-VM** with the username
 phuocthanhlamnguyen-gif, talked with each other about whether they should make a new language. And that's how 
 the language was formed. As the project grows, with more commits and packed with perks and features, 
-we have also decided to make a GitHub organization.
+we have also decided to make a GitHub organization or organize stuff better.
+
+## Wanna help?
+
+If you want to help us, please go to the Ciya meta repo to get all the repos, or
+go to the main Ciyac repo to get the programming language.
