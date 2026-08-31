@@ -13,5 +13,7 @@ we have also decided to make a GitHub organization or organize stuff better.
 
 ## Wanna help?
 
-If you want to help us, please go to the Ciya meta repo to get all the repos, or
-go to the main Ciyac repo to get the programming language.
+If you want to help us, please go to the Ciya meta repo to get all the main ones, or
+go to the main Ciyac repo to get the programming language. But you have to read the
+CONTRIBUTING.md in Ciyac origin/development to get the most support and rules about
+the project
